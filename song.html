@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Song - Guitar Tabs</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a class="back" href="index.html">← Back</a>
+            <h1 id="song-title">Song</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="galleries" class="galleries">
+            <div class="loading">Loading galleries…</div>
+        </div>
+    </main>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button id="lb-close" class="lb-close">✕</button>
+        <button id="lb-prev" class="lb-nav lb-prev" aria-label="Previous">‹</button>
+        <img id="lb-img" src="" alt="" />
+        <button id="lb-next" class="lb-nav lb-next" aria-label="Next">›</button>
+        <div id="lb-caption" class="lb-caption"></div>
+    </div>
+
+    <script src="assets/js/song.js"></script>
+</body>
+
+</html>

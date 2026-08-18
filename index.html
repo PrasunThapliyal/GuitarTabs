@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Guitar Tabs</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1>Guitar Tabs</h1>
+            <p class="lead">Browse song tab galleries. Click a song to view screenshots.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="songs" class="songs-list">
+            <div class="loading">Loading songs…</div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">Built with ♥ — place your song folders under <strong>media/</strong></div>
+    </footer>
+
+    <!-- Embedded fallback for opening via file:// — kept in sync with songs.json for offline usage -->
+    <script id="songs-data" type="application/json">
+        {
+            "songs": [
+                {
+                    "id": "ShapeOfMyHeart",
+                    "title": "Shape Of My Heart"
+                },
+    {
+      "id": "StairwayToHeaven",
+      "title": "Stairway To Heaven"
+    }
+            ]
+        }
+        </script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
